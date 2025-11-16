@@ -1,0 +1,157 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 20px;
+  min-height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+header {
+  background: #2575fc;
+  color: white;
+  padding: 30px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+#table-container {
+  padding: 40px;
+  overflow-x: auto;
+  background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 100%);
+}
+
+#table-container .table-cuaca {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+#table-container .table-cuaca thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.table-cuaca th {
+  padding: 20px 15px;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.05em;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  border: none;
+  position: relative;
+}
+
+.table-cuaca th::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.5);
+  transition: width 0.3s ease;
+}
+
+.table-cuaca th:hover::after {
+  width: 80%;
+}
+
+.table-cuaca tbody tr {
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.table-cuaca tbody tr:nth-child(even) {
+  background: linear-gradient(90deg, #f0f9ff 0%, #ffffff 100%);
+}
+
+.table-cuaca tbody tr:hover {
+  background: linear-gradient(90deg, #e0eaff 0%, #f0f2ff 100%);
+  transform: scale(1.02);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.2);
+  position: relative;
+  z-index: 10;
+}
+
+.table-cuaca td {
+  padding: 20px 15px;
+  text-align: center;
+  border-bottom: 1px solid rgba(102, 126, 234, 0.1);
+  font-size: 1em;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.table-cuaca td:last-child td {
+  border-bottom: none;
+}
+
+.table-cuaca td:first-child {
+  font-weight: 600;
+  color: #667eea;
+  font-size: 1.1em;
+}
+
+.table-cuaca td:nth-child(2) {
+  font-weight: 500;
+  color: #555;
+}
+
+.table-cuaca td:last-child {
+  font-weight: 700;
+  color: #764ba2;
+  font-size: 1.15em;
+  position: relative;
+}
+
+.table-cuaca td:last-child::after {
+  content: "%";
+  font-size: 0.8em;
+  margin-left: 2px;
+  opacity: 0.7;
+}
+
+/* Scrollbar */
+#table-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+#table-container::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+#table-container::-webkit-scrollbar-thumb {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 10px;
+}
+
+#table-container::-webkit-scrollbar-thumb:hover {
+  background: linear-gradien(135deg, #764ba2 0, #667eea 100%);
+}
